@@ -360,6 +360,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9dcbfe9de03bdf046a7696105e997612, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TestEnemy
+  Render_Libray: {fileID: 0}
   arkhalis_player: {fileID: 0}
   ariamis_player: {fileID: 0}
   Enemy_Stats: {fileID: 11400000, guid: af9f91f5bc5929143915793b3c8017ed, type: 2}
@@ -374,4 +375,6 @@ MonoBehaviour:
     m_Bits: 8
   EnemyTimeMoving: 0.138
   WallCheckDistance: 0.1
+  CurrentTarget: {fileID: 0}
+  IsAttacking: 0
   HPStatus_Enemy: 0
