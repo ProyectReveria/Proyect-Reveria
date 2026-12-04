@@ -35,13 +35,14 @@ namespace Ink_In_Dreams_Interactive.Economy
         /// <param name="Playermoney"></param>
         public void AddToList(Func<bool> Return_IfPurchase, float Playermoney, _ShopItem_ item_) 
         {
+            RMC_ThePlayerGeneralManager GeneralManager = UnityEngine.Object.FindAnyObjectByType<RMC_ThePlayerGeneralManager>();
             
             if (!Return_IfPurchase())
             {
                 return; 
             } else 
             {
-                RMC_ThePlayerGeneralManager.add_ToList_PurchaseItems(item_);
+                GeneralManager.add_ToList_PurchaseItems(item_);
                //Terminar la interaccion en orden de: La funcion da un valor, el Valor se confirma, de ser el caso correcto entonces agrega a la lista de objetos comprados, caso contrario continua en linea recta.
             }
         }

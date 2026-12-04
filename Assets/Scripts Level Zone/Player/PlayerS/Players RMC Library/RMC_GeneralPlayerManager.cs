@@ -149,7 +149,7 @@ namespace RMC.Player_Interaction.ThePlayerGeneralManager
 
         #region On_PurcheseObject
 
-        public static void add_ToList_PurchaseItems(_ShopItem_ item)
+        public  void add_ToList_PurchaseItems(_ShopItem_ item)
         {
             Game_Data_FromSave.allPurcheseItem.Add(item);
         }
