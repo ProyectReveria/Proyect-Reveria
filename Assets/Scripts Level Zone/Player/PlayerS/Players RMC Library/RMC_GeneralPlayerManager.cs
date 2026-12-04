@@ -7,6 +7,7 @@ using Unity.VectorGraphics;
 using System.IO;
 using System.Collections.Generic;
 using UnityEngine.Events;
+using Ink_In_Dreams_Interactive.Economy;
 ///<Recordatorios>
 /// Agregar los flac de las mejoras conforme se agreugen.
 namespace RMC.Player_Interaction.ThePlayerGeneralManager
@@ -38,6 +39,8 @@ namespace RMC.Player_Interaction.ThePlayerGeneralManager
             //Do Not Give It the Wrong Path (Can be really bad)
             public  string _SafeFilePath = Path_List.DefaultSaveFile_Path; 
             public string PlayerScene; 
+
+            public List<_ShopItem_> allPurcheseItem = new(); 
 
             //Redundantemente necesario
 
@@ -144,6 +147,13 @@ namespace RMC.Player_Interaction.ThePlayerGeneralManager
         #endregion
 
 
+        #region On_PurcheseObject
+
+        public static void add_ToList_PurchaseItems(_ShopItem_ item)
+        {
+            Game_Data_FromSave.allPurcheseItem.Add(item);
+        }
+        #endregion
     }
 
 }

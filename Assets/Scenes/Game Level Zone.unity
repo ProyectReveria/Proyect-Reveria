@@ -5309,7 +5309,7 @@ MonoBehaviour:
   Stats: {fileID: 11400000, guid: 6a379a316092a984f8d979cf37d0b09e, type: 2}
   Arkhalis_HPStatus: 2
   Ariamis_HPstatus: 2
-  _IsAriamisActive: 0
+  _IsAriamisActive: 1
   _IsArkhalisActive: 1
   PlayerCanMove: 1
   healthSquaresUI: {fileID: 100879365}
